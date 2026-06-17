@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@800&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | Advice generator app</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <main class="card">
+    <span class="card__label">Advice <span id="advice-id">1</span></span>
+    <p class="card__quote" id="advice-text">"It is easy to sit up and take notice, what's difficult is getting up and
+      taking action."</p>
+
+    <div class="card__divider">
+      <picture>
+        <source media="(min-width: 600px)" srcset="./images/pattern-divider-desktop.svg">
+        <img src="./images/pattern-divider-mobile.svg" alt="" aria-hidden="true">
+      </picture>
+    </div>
+
+    <button class="card__btn" id="dice-btn" aria-label="Generate new advice">
+      <img src="./images/icon-dice.svg" alt="" aria-hidden="true">
+    </button>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="https://github.com/Sherif Abdulazeez" target="_blank"> Sherif Abdulazeez</a>.
+  </footer>
+
+  <script src="js/index.js"></script>
+</body>
+
+</html>
